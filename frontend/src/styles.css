@@ -1,0 +1,398 @@
+/* Base Styles */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.app-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header Styles */
+h1, h2, h3 {
+    color: #333;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+/* Button Styles */
+.button {
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 6px;
+}
+
+.button:hover {
+    background-color: #3a7bc8;
+}
+
+.delete-button {
+    background-color: #ff6b6b;
+}
+
+.delete-button:hover {
+    background-color: #ff5252;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #f0f0f0;
+    font-weight: bold;
+}
+
+tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* Status Styles */
+.overdue {
+    background-color: #ffdddd;
+}
+
+.due-soon {
+    background-color: #fff3cd;
+}
+
+.selected {
+    background-color: #e0e0e0;
+}
+
+/* Modal Styles */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    width: 80%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.guidelines-modal {
+    max-width: 700px;
+}
+
+.guideline-item {
+    margin-bottom: 20px;
+}
+
+.guideline-item h3 {
+    margin-bottom: 5px;
+}
+
+.guideline-item p {
+    margin-top: 0;
+    color: #666;
+}
+
+.guideline-item pre {
+    white-space: pre-wrap;
+    background-color: #f5f5f5;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+/* Error Styles */
+.error-text {
+    color: #d9534f;
+    margin-bottom: 15px;
+}
+
+/* Login Styles */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Stats Styles */
+.stats {
+    margin: 20px 0;
+    display: flex;
+    gap: 20px;
+}
+
+.overdue-stat {
+    color: #d9534f;
+}
+
+/* Button Group Styles */
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    justify-content: flex-end;
+}
+
+/* Controls Styles */
+.controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+/* Add to styles.css */
+.guidelines-list {
+    max-height: 60vh;
+    overflow-y: auto;
+  }
+  
+  .guideline-item {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .delete-button {
+    background-color: #ff4444;
+    color: white;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+  }
+  
+  .delete-button:hover {
+    background-color: #cc0000;
+  }
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .modal-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 500px;
+  }
+  
+  .form-group {
+    margin-bottom: 1rem;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+  
+  .form-group input {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .button-group {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  
+  .error-text {
+    color: red;
+    margin-bottom: 1rem;
+  }
+.service-history-container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .vehicle-header {
+    background: #f5f5f5;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+  }
+  
+  .service-table {
+    margin-top: 20px;
+    overflow-x: auto;
+  }
+  
+  .service-table table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .service-table th, .service-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .service-table th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+  }
+  
+  .status {
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.8em;
+    padding: 4px 8px;
+    border-radius: 3px;
+  }
+  
+  .status.overdue {
+    background-color: #ffebee;
+    color: #c62828;
+  }
+  
+  .status.due-soon {
+    background-color: #fff8e1;
+    color: #f57f17;
+  }
+  
+  .status.ok {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+  }
+  
+  .no-services {
+    padding: 20px;
+    text-align: center;
+    background: #f5f5f5;
+    border-radius: 5px;
+  }
+  
+  .form-row {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .form-row .form-group {
+    flex: 1;
+  }
+  
+  .notification-group {
+    margin: 20px 0;
+    padding: 15px;
+    background: #f0f7ff;
+    border-radius: 5px;
+  }
+
+.loading {
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin: 20px;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    min-width: 300px;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.btn-cancel {
+    background: #ccc;
+    padding: 6px 12px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-confirm {
+    background: #d9534f;
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    cursor: pointer;
+}
